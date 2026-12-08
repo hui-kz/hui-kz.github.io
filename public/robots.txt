@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hui-kz.github.io/sitemap-index.xml
